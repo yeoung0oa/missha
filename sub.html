@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>상품 상세 페이지</title>
+  <link rel="stylesheet" href="sub.css">
+</head>
+<body>
+  <header class="header">
+        <button class="back-btn" aria-label="뒤로가기">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2"/>
+            </svg>
+        </button>
+        <button class="home-btn" aria-label="홈">
+          <img src="image/home.svg" alt="">
+        </button>
+        <h1 class="header-title">[델라토비 에디션] 팔티놀 모공 리셋 세럼</h1>
+        <button class="search-btn" aria-label="검색">
+          <img src="image/search.svg" alt="">
+        </button>
+        <button class="cart-btn" aria-label="장바구니">
+          <img src="image/bag.svg" alt="">
+        </button>
+    </header>
+
+    <!-- Image Slider -->
+    <section class="product-slider">
+        <button class="slider-btn prev-btn" aria-label="이전 이미지">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2"/>
+            </svg>
+        </button>
+        
+        <div class="slider-container">
+            <div class="slider-track">
+                <div class="slide active">
+                    <img src="image/상세1.jpg" alt="상품 이미지 1">
+                </div>
+                <div class="slide">
+                    <img src="image/상세2.jpg" alt="상품 이미지 2">
+                </div>
+                <div class="slide">
+                    <img src="image/상세3.jpg" alt="상품 이미지 3">
+                </div>
+            </div>
+        </div>
+
+        <button class="slider-btn next-btn" aria-label="다음 이미지">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2"/>
+            </svg>
+        </button>
+
+        <div class="slider-pagination">
+            <span class="current-slide">1</span> / <span class="total-slides">3</span>
+        </div>
+    </section>
+
+    <!-- Product Info -->
+    <section class="product-info">
+        <div class="badge-container">
+            <span class="badge best">BEST</span>
+        </div>
+        
+        <h2 class="product-title">[델라토비 에디션] 팔티놀 모공 리셋 세럼 75ml</h2>
+        
+        <div class="rating">
+            <span class="stars">★★★★☆</span>
+            <span class="rating-score">4.9점(74)</span>
+        </div>
+
+        <div class="tags">
+            <span class="tag">#모공관리</span>
+            <span class="tag">#피부결/탄력</span>
+        </div>
+
+        <div class="price-container">
+            <span class="discount-rate">30%</span>
+            <span class="sale-price">39,200원</span>
+            <span class="original-price">56,000원</span>
+        </div>
+
+        <div class="promotion-notice">
+            사은품 증정 · 해당 상품 포함 30,000원 이상 구매 시 사은품 지급
+        </div>
+
+        <div class="action-buttons">
+            <button class="wishlist-btn" aria-label="찜하기">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </button>
+            <button class="share-btn" aria-label="공유하기">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <circle cx="18" cy="5" r="3" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="6" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="18" cy="19" r="3" stroke="currentColor" stroke-width="2"/>
+                    <path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="delivery-info">
+            <div class="info-row2">
+                <span class="label">배송비</span>
+                <span class="value">무료배송(25,000원 이상 구매 시 무료)<br>도서 산간 지방은 0원 추가</span>
+            </div>
+            <div class="info-row2">
+                <span class="label">용량/구성</span>
+                <span class="value">75ml</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tab Menu -->
+    <nav class="tab-menu">
+        <button class="tab-btn active" data-tab="detail">상품정보</button>
+        <button class="tab-btn" data-tab="sales">판매정보</button>
+        <button class="tab-btn" data-tab="review">리뷰(74)</button>
+        <button class="tab-btn" data-tab="inquiry">상품문의(12)</button>
+    </nav>
+
+    <!-- Tab Content -->
+    <div class="tab-content-container">
+        <div class="tab-content active" id="detail">
+            <!-- 상품 정보 이미지가 여기에 들어갈 예정 -->
+            <div class="content-placeholder">
+                <img src="image/상품정보.png" alt="">
+            </div>
+        </div>
+        
+        <div class="tab-content" id="sales">
+            <div class="content-placeholder">
+              <div class="sales-info-container">
+        <!-- 상품정보제공고시 -->
+        <div class="info-section">
+            <button class="section-header" data-target="product-info">
+                <span>상품정보제공고시</span>
+                <svg class="chevron" width="20" height="20" viewBox="0 0 20 20">
+                    <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" fill="none"/>
+                </svg>
+            </button>
+            <div class="section-content active" id="product-info">
+                <div class="info-table">
+                    <div class="info-row">
+                        <div class="info-label">용량/중량</div>
+                        <div class="info-value">75ml</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">제품 주요 사양</div>
+                        <div class="info-value">모든 피부</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">사용기한</div>
+                        <div class="info-value">발송일로부터 사용기한이 24개월 이상 남은 제품으로 발송</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">사용방법</div>
+                        <div class="info-value">상품 상세 설명 참조</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">제조연월 및 책임판매업자</div>
+                        <div class="info-value">코스메슈어(주)케이엘케이에이치</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">제조국</div>
+                        <div class="info-value">한국</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">전성분</div>
+                        <div class="info-value">정제수, 메틸프로판디올, 글리세린, 나이아신아마이드, 에코-디지털, 1,2-헥산디올, 디이프로필렌글리콜, 알로에잎즙, 프로판디올, 레티닐팔미테이트(비타민A)(3000ppm), 판테놀, 레티노익(비타민A)(10ppm), 폴리데세스-6, 트로메타민, 카프릴릴글라이콜, 카카오추출물, 초피나무열매추출물, 작약뿌리추출물, 오렌지꽃추출물, 울금뿌리추출물, 백자양지추출물, 크산탄검, 알란토인, 아데노신, 디소듐이디티에이, 다이메티콘/비닐다이메티콘크로스폴리머, 아이소프로필라노레이트, 아이드프록시페놀라미드, 시클로덱스트린, 글리실릭애씨드, 프로필렌글리콜, 레티놀, 디소듐포스페이트, 토코페롤(비타민E), 비에이치티, 폴리소르베이트, 에텍실헥실글리세린, 디메틸아이소소르바이드, 사플라신, 다이메틸아세트아미드, 옥살릭애씨드, 다이프로필렌글라이콜, 솔비탄아이소스테아레이트, 스쿠알란, 시클로펜타실록세인, 토코페릴아세테이트(비타민E), 향료, 다이글루코실갈락틱애씨드, 팔미틸펜타펩타이드-4, 페놀디스리인보스페이트/설파이드믹스라이트/골데노스신, 디메티콘, 마데카소사이드, 에텍시디글라이콜, 펜틸렌글라이콜(아이소프로필알코올-나이메)이티-폴리소르베이트-20, 포타슘소르베이트, 레시틴, 디소듐이디티에이비엠더블유알에이치, 에덴스카른바마이드엠에이치엔에이레틀파티드, 트라이펩타이드-1, 토코페릴, 커피씨추출물엑스이어바이오신이바이드, 아라키딜알코올, 다이펩타이드다이아미노뷰틸벤질아마이드, 카프릴릴/카프릴글루코사이드, 세라마이드엔피, 카페인, 진달래, 비덴틴</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">식품의약품안전처 심사 필 유무</div>
+                        <div class="info-value">주름개선 & 미백 2중 기능성 화장품</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">사용할 때의 주의사항</div>
+                        <div class="info-value">
+                            가. 화장품 사용 시 또는 사용 후 직사광선에 의하여 사용부위가 붉은 반점, 부어오름 또는 가려움증 등의 이상 증상이나 부작용이 있는 경우에는 전문의 등과 상담할 것<br>
+                            나. 상처가 있는 부위 등에는 사용을 자제할 것<br>
+                            다. 보관 및 취급 시 주의사항<br>
+                            1) 어린이의 손이 닿지 않는 곳에 보관할 것<br>
+                            2) 직사광선을 피해서 보관할 것
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">품질보증기준</div>
+                        <div class="info-value">본 제품에 이상이 있을 경우 공정거래위원회 고시 소비자분쟁해결기준에 의해 보여 보상해 드립니다.</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">제품명 등급</div>
+                        <div class="info-value">아티초</div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-label">소비자상담 전화번호<br>(판매업/생산업)</div>
+                        <div class="info-value">080-080-4936</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 배송안내 -->
+        <div class="info-section">
+            <button class="section-header" data-target="delivery-info">
+                <span>배송안내</span>
+                <svg class="chevron" width="20" height="20" viewBox="0 0 20 20">
+                    <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" fill="none"/>
+                </svg>
+            </button>
+            <div class="section-content active" id="delivery-info">
+                <div class="content-text">
+                    <h4>배송비</h4>
+                    <p>- 2,500원 (단, 25,000원 이상 구매하시면 무료입니다.)</p>
+                    <p>- 도서 산간 지방은 0원 추가 발생</p>
+                    <p>- 단, 고객님의 단순 변심으로 인한 반품/교환은 고객님께서 부담하셔야 합니다.</p>
+
+                    <h4>배송기간</h4>
+                    <p>- 영업 확인 후 (최근 급번일, 무통장입금일) 2~3일 이내 발송 예정.</p>
+                    <p>단, 주말 또는 공휴일이 있을 경우 1~2일이 더 소요될 수 있습니다.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 교환/반품안내 -->
+        <div class="info-section">
+            <button class="section-header" data-target="return-info">
+                <span>교환/반품안내</span>
+                <svg class="chevron" width="20" height="20" viewBox="0 0 20 20">
+                    <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" fill="none"/>
+                </svg>
+            </button>
+            <div class="section-content active" id="return-info">
+                <div class="content-text">
+                    <h4>교환/반품 회수 비용</h4>
+                    <p>- 예상 반품비 : 2,500원(편도)</p>
+                    <p>- 예상 교환비 : 2,500원(편도)</p>
+                    <p>- 상품이나 서비스 하자가 있는 경우 교환 및 반품에 필요한 비용은 무료입니다.</p>
+                    <p class="note">단순 변심, 착오 구매의 의한 교환 및 반품은 회수 및 배송에 필요한 비용은 고객님께서 보유 부담하셔야 합니다.<br>(제주도 및 도서산간 지역에는 추가 운임이 발생할 수 있습니다.)</p>
+
+                    <h4>교환/반품 신청기간</h4>
+                    <p>- 교환/반품 신청의 경우 배송 완료 후 7일 이내 [마이페이지 > 주문/배송조회]에서 신청 가능합니다.</p>
+                    <p>- 공급받은 상품 내용이 표시 · 광고 내용과 다르거나 다르게 이행된 경우에는 그 상품을 공급받은 날부터 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날부터 30일 이내 신청 가능합니다.<br>(단일/고정 배송완료일 기준)</p>
+
+                    <h4>교환/반품 불가 안내</h4>
+                    <p>- 다음 변경으로 인한 교환/반품은 가능 (기간내를 경과 후 7일)을 초과한 경우</p>
+                    <p>- 포장 훼손 및 사용 또는 일부 소비에 의해 상품의 가치가 훼손된 경우</p>
+                    <p>- 구매한 상품의 구성상품 누락(견본/상품 세트, 사은품 등)</p>
+                    <p>- 복제가 가능한 재화 등의 포장을 훼손한 경우</p>
+                    <p>- 취급 부주의로 인한 파손, 고장, 오염된 경우</p>
+                    <p>- 사용 후 피부 트러블이 의한 교환 반품 시 의사 소견서 증명(이에 반품 가능)<br>(단, 기타 개인 고객의 부담해야 함)</p>
+                    <p>- 부상 교환을 위해 고의로 상품을 훼손으로 만든 경우</p>
+                    <p>- 소비자의 주문에 따라 개별적으로 생산되는 재화 등 또는 이와 유사한 재화 등에 대하여 청약철회 등을 인정하지 경우 그 사실을 재화 등의 포장이나 그 밖에 소비자가 쉽게 알 수 있는 곳에 명확하게 적시하거나 시험 사용 상품을 제공하는 등의 방법으로 청약 철회 등을 제한 내용을 소비자에게 분명하게 밝혀 확인을 받은 경우</p>
+                    <p>- 시간의 경과에 의해 재판매가 곤란할 정도로 상품 등의 가치가 현저히 감소한 경우</p>
+                </div>
+            </div>
+        </div>
+    </div>
+            </div>
+        </div>
+        
+      <div class="tab-content" id="review">
+        <div class="content-placeholder">
+          <div class="review-container">
+            <!-- 리뷰 헤더 -->
+            <div class="review-header">
+                <h2>상품평 작성하기</h2>
+            </div>
+            <!-- 리뷰 통계 -->
+            <div class="review-stats">
+              <p class="total-reviews">총 <strong>74</strong>건의 상품평이 있습니다.</p>
+
+              <div class="satisfaction-box">
+              <h3>제품 만족도</h3>
+                
+                <div class="satisfaction-item">
+                  <span class="label">수분감</span>
+                  <span class="rating-text">촉촉함</span>
+                  <div class="progress-bar">
+                      <div class="progress-fill" style="width: 80%"></div>
+                  </div>
+                  <span class="percentage">71%</span>
+                </div>
+
+                <div class="satisfaction-item">
+                  <span class="label">자극/트러블</span>
+                  <span class="rating-text">없음</span>
+                  <div class="progress-bar">
+                      <div class="progress-fill" style="width: 67%"></div>
+                  </div>
+                  <span class="percentage">75%</span>
+                </div>
+
+                <div class="satisfaction-item">
+                  <span class="label">기능/효과</span>
+                  <span class="rating-text">좋음</span>
+                  <div class="progress-bar">
+                      <div class="progress-fill" style="width: 80%"></div>
+                  </div>
+                  <span class="percentage">71%</span>
+                </div>
+
+                <div class="satisfaction-item">
+                  <span class="label">향</span>
+                  <span class="rating-text">좋음</span>
+                  <div class="progress-bar">
+                      <div class="progress-fill" style="width: 63%"></div>
+                  </div>
+                  <span class="percentage">70%</span>
+                </div>
+              </div>
+            </div>
+
+    <!-- 필터 탭 -->
+            <div class="filter-tabs">
+              <button class="filter-tab active">최신순</button>
+              <button class="filter-tab">추천순</button>
+              <button class="filter-tab">별점순</button>
+              <button class="show-photos-btn">포토상품평 모아보기</button>
+            </div>
+
+    <!-- 리뷰 리스트 -->
+            <div class="review-list">
+              <!-- 리뷰 아이템 1 -->
+              <div class="review-item">
+                <div class="review-header-row">
+                  <span class="reviewer-name">hd***</span>
+                  <span class="review-date">2025-03-25</span>
+                </div>
+
+                <div class="review-rating">
+                  <div class="review-badges">
+                    <span class="badge best">베스트</span>
+                  </div>
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-number">5.0</span>
+                  <button class="btn-helpful">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M14 5.5C14 4.67 13.33 4 12.5 4H9.45L9.9 1.89C9.91 1.82 9.92 1.75 9.92 1.67C9.92 1.37 9.8 1.09 9.61 0.9L8.88 0.17L4.94 4.11C4.67 4.38 4.5 4.75 4.5 5.17V11.5C4.5 12.33 5.17 13 6 13H11C11.65 13 12.21 12.61 12.43 12.03L14.34 7.36C14.43 7.13 14.5 6.88 14.5 6.61V5.5H14ZM2 13H3.5V5H2V13Z" fill="currentColor"/>
+                    </svg>
+                    추천
+                  </button>
+                  <button class="btn-report">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                      <path d="M8 4V9M8 11V11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    신고
+                  </button>
+                </div>
+                <div class="review-content">
+                  <p>지난번에 구매했는데 너무 좋아서 기꺼이 쌀 때 더 구매합니다.<br>발림도 좋고 촉촉하니 아주 좋아요. 딸내미한테도 써보라고 하니 만족하네요.</p>
+                </div>
+                <button class="btn-more">
+                  더보기
+                  <svg width="16" height="16" viewBox="0 0 16 16">
+                    <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="2" fill="none"/>
+                  </svg>
+                </button>
+                <div class="review-images">
+                  <img src="image/리뷰1.png" alt="리뷰 이미지">
+                </div>
+              </div>
+
+              <!-- 리뷰 아이템 2 -->
+              <div class="review-item">
+                <div class="review-header-row">
+                  <span class="reviewer-name">iruka_4***</span>
+                  <span class="review-date">2025-03-25</span>
+                </div>
+                <div class="review-rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-number">5.0</span>
+                  <button class="btn-helpful">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M14 5.5C14 4.67 13.33 4 12.5 4H9.45L9.9 1.89C9.91 1.82 9.92 1.75 9.92 1.67C9.92 1.37 9.8 1.09 9.61 0.9L8.88 0.17L4.94 4.11C4.67 4.38 4.5 4.75 4.5 5.17V11.5C4.5 12.33 5.17 13 6 13H11C11.65 13 12.21 12.61 12.43 12.03L14.34 7.36C14.43 7.13 14.5 6.88 14.5 6.61V5.5H14ZM2 13H3.5V5H2V13Z" fill="currentColor"/>
+                    </svg>
+                    추천
+                  </button>
+                  <button class="btn-report">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M8 4V9M8 11V11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    신고
+                  </button>
+                </div>
+                <div class="review-content">
+                  <p>데이용으로 쓰는데 확실히 얼굴 모공부분이 좀 덜 보이는 느낌이 있고,<br>레티놀 세럼인것에 비해 매우 촉촉함, 지정이나 중성이신 분들은 조금 과할 수도 있을 것 같아요</p>
+                </div>
+                <button class="btn-more">
+                  더보기
+                  <svg width="16" height="16" viewBox="0 0 16 16">
+                    <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="2" fill="none"/>
+                  </svg>
+                </button>
+              </div>
+
+                <!-- 리뷰 아이템 3 -->
+              <div class="review-item">
+                <div class="review-header-row">
+                  <span class="reviewer-name">hd***</span>
+                  <span class="review-date">2025-03-25</span>
+                </div>
+                <div class="review-rating">
+                  <span class="stars">★★★★★</span>
+                  <span class="rating-number">5.0</span>
+                  <button class="btn-helpful">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M14 5.5C14 4.67 13.33 4 12.5 4H9.45L9.9 1.89C9.91 1.82 9.92 1.75 9.92 1.67C9.92 1.37 9.8 1.09 9.61 0.9L8.88 0.17L4.94 4.11C4.67 4.38 4.5 4.75 4.5 5.17V11.5C4.5 12.33 5.17 13 6 13H11C11.65 13 12.21 12.61 12.43 12.03L14.34 7.36C14.43 7.13 14.5 6.88 14.5 6.61V5.5H14ZM2 13H3.5V5H2V13Z" fill="currentColor"/>
+                    </svg>
+                    추천
+                  </button>
+                  <button class="btn-report">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        <path d="M8 4V9M8 11V11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    신고
+                  </button>
+                </div>
+                <div class="review-content">
+                  <p>믿고쓰는 미샤 기초라인이에요 꾸준히 사용중이에요ㅎㅎ</p>
+                </div>
+                <button class="btn-more">
+                  더보기
+                  <svg width="16" height="16" viewBox="0 0 16 16">
+                    <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="2" fill="none"/>
+                  </svg>
+                </button>
+                <div class="review-images">
+                  <img src="image/리뷰2.png" alt="리뷰 이미지">
+                </div>
+              </div>
+            </div>
+
+    <!-- 페이지네이션 -->
+            <div class="pagination">
+              <button class="page-number active">1</button>
+              <button class="page-number">2</button>
+              <button class="page-number">3</button>
+              <button class="page-number">4</button>
+              <button class="page-number">5</button>
+            </div>
+          </div>
+        </div>
+      </div>
+        
+      <div class="tab-content" id="inquiry">
+        <div class="content-placeholder">
+          <p>상품 문의</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recommendation Section -->
+    <section class="recommendation">
+        <h3 class="section-title">YOU MIGHT ALSO LIKE</h3>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image/like1.png" alt="추천 상품 1">
+                    <span class="badge-icon water">수분</span>
+                    <span class="badge-icon sale">특가</span>
+                </div>
+                <h4 class="product-name">티킹 래볼루션 나이아신아마이드 앰플링 스틱 10g</h4>
+                <p class="product-price">38,000원</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="image/like2.png" alt="추천 상품 2">
+                </div>
+                <h4 class="product-name">슈퍼 아쿠아 울트라 하이알론 크림 70ml</h4>
+                <p class="product-price"><span class="discount">30%</span> 6,300원</p>
+            </div>
+        </div>
+    </section>
+
+      <footer>
+    <nav class="footer-nav">
+      <a href="#partner">PARTNER ZONE</a>
+      <a href="#terms">이용약관</a>
+      <a href="#privacy">개인정보처리방침</a>
+    </nav>
+
+    <div class="family-site-wrapper">
+      <select class="family-site-select" id="familySite">
+        <option value="">Family Site</option>
+        <option value="nunc">nunc</option>
+        <option value="apieu">A'pieu</option>
+        <option value="ablecnc">ABLE C&C</option>
+      </select>
+    </div>
+
+    <div class="company-info">
+      <div class="company-name">(주)에이블씨앤씨</div>
+      <div>서울특별시 중구 남대문로 78, 7층(남창1가, 타임워크광동빌딩)</div>
+      <div>E-Mail | <a href="mailto:cs@ableshop.net">cs@ableshop.net</a></div>
+    </div>
+
+    <div class="copyright">
+      COPYRIGHT © ABLEC&C. ALL RIGHT RESERVED.
+    </div>
+
+    <div class="social-links">
+      <a href="https://youtube.com" target="_blank" aria-label="YouTube">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+        </svg>
+      </a>
+      <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+        </svg>
+      </a>
+      <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+        </svg>
+      </a>
+    </div>
+    </footer>
+
+    <script src="sub.js"></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>마이페이지</title>
+    <link rel="stylesheet" href="mypage.css">
+</head>
+<body>
+  <!-- 헤더 -->
+  <header class="header">
+    <button class="menu-btn" aria-label="메뉴">
+      <a href="index.html"><img src="image/home.svg" alt=""></a>
+    </button>
+    <h1 class="logo">마이페이지</h1>
+    <div class="header-icons">
+      <button class="cart-btn" aria-label="장바구니">
+        <img src="image/bag.svg" alt="">
+      </button>
+    </div>
+  </header>
+
+  <div class="mypage-container">
+    <!-- 프로필 섹션 -->
+    <div class="profile-section">
+        <div class="profile-header">
+            <div class="profile-icon">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <circle cx="20" cy="20" r="19" stroke="#ccc" stroke-width="2"/>
+                    <circle cx="20" cy="15" r="6" fill="#ccc"/>
+                    <path d="M8 35C8 28 13 24 20 24C27 24 32 28 32 35" stroke="#ccc" stroke-width="2"/>
+                </svg>
+            </div>
+            <div class="profile-info">
+                <div class="profile-name">
+                    <span>김미샤</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7 10L13 10M10 7L10 13" stroke="#999" stroke-width="2"/>
+                    </svg>
+                </div>
+                <p class="profile-email">missha@example.com</p>
+            </div>
+        </div>
+
+        <div class="stats-row">
+            <div class="stat-item">
+                <div class="stat-value">3,500</div>
+                <div class="stat-label">포인트</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <div class="stat-value">2</div>
+                <div class="stat-label">쿠폰</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <div class="stat-value">12</div>
+                <div class="stat-label">좋아요</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 메뉴 그리드 -->
+    <div class="menu-grid">
+      <!-- 첫 번째 줄 -->
+      <div class="menu-item">
+        <div class="menu-icon">
+          <img src="image/box.svg" alt="">
+        </div>
+        <span class="menu-label">주문/배송 조회</span>
+      </div>
+      <div class="menu-item">
+        <div class="menu-icon">
+          <span class="badge">12</span>
+          <img src="image/heart.svg" alt="">
+        </div>
+        <span class="menu-label">찜한 상품</span>
+      </div>
+      <div class="menu-item">
+        <div class="menu-icon">
+          <span class="badge new">NEW</span>
+          <img src="image/gift.svg" alt="">
+        </div>
+        <span class="menu-label">이벤트</span>
+      </div>
+      <div class="menu-item">
+        <div class="menu-icon">
+          <span class="badge">2</span>
+          <img src="image/coupon.svg" alt="">
+          </svg>
+        </div>
+        <span class="menu-label">쿠폰함</span>
+      </div>
+      <!-- 두 번째 줄 -->
+      <div class="menu-item">
+        <div class="menu-icon">
+          <img src="image/bell.svg" alt="">
+        </div>
+        <span class="menu-label">알림</span>
+      </div>
+      <div class="menu-item">
+        <div class="menu-icon">
+          <img src="image/review.svg" alt="">
+        </div>
+        <span class="menu-label">리뷰 관리</span>
+      </div>
+      <div class="menu-item">
+        <div class="menu-icon">
+          <img src="image/question.svg" alt="">
+        </div>
+        <span class="menu-label">고객센터</span>
+      </div>
+      <div class="menu-item">
+        <div class="menu-icon">
+            <img src="image/setting.svg" alt="">
+        </div>
+        <span class="menu-label">설정</span>
+      </div>
+    </div>
+
+    <!-- 최근 주문내역 -->
+    <div class="order-section">
+      <div class="section-header">
+        <h3>최근 주문내역</h3>
+        <a href="#" class="view-all">
+          전체보기
+          <svg width="16" height="16" viewBox="0 0 16 16">
+              <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="2" fill="none"/>
+          </svg>
+        </a>
+      </div>
+
+        <!-- 주문 아이템 1 -->
+      <div class="order-item">
+        <div class="order-header">
+          <span class="order-date">2025.01.03</span>
+          <span class="order-status pending">배송완료</span>
+        </div>
+
+        <div class="order-content">
+          <div class="product-image">
+              <img src="image/best1.png" alt="레드빈 포어 세럼">
+          </div>
+          <div class="product-info">
+            <h4 class="product-name">팥티놀 모공 데드 필 드롭</h4>
+            <p class="product-option">15g</p>
+            <p class="product-price">28,000원</p>
+          </div>
+        </div>
+
+        <div class="order-actions">
+          <button class="action-btn">리뷰 작성</button>
+          <button class="action-btn">재구매</button>
+        </div>
+      </div>
+
+        <!-- 주문 아이템 2 -->
+        <div class="order-item">
+            <div class="order-header">
+                <span class="order-date">2024.12.28</span>
+                <span class="order-status confirm">구매확정</span>
+            </div>
+
+            <div class="order-content">
+                <div class="product-image">
+                    <img src="image/my.jpg" alt="M 퍼펙트 커버 BB크림">
+                </div>
+                <div class="product-info">
+                    <h4 class="product-name">글로우 스킨밤</h4>
+                    <p class="product-option">50ml</p>
+                    <p class="product-price">16,800원</p>
+                </div>
+            </div>
+
+            <div class="order-actions">
+                <button class="action-btn">리뷰 작성</button>
+                <button class="action-btn">재구매</button>
+            </div>
+        </div>
+    </div>
+  </div>
+
+    <!-- 하단 네비게이션 -->
+  <nav class="bottom-nav">
+    <a href="#"><img src="image/home.svg" alt="Home"><span>홈</span></a>
+    <a href="#"><img src="image/menu.svg" alt="Menu"><span>메뉴</span></a>
+    <a href="mypage.html"><img src="image/mypage.svg" alt="MyPage"><span>마이페이지</span></a>
+    <a href="#"><img src="image/bag.svg" alt="Bag"><span>장바구니</span></a>
+  </nav>
+
+    <script src="mypage.js"></script>
+</body>
+</html>

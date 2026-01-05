@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>MISSHA Mobile Main</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="main-header">
+    <div class="header-bar">
+      <span class="logo-text">MISSHA</span>
+      <button class="search-btn" aria-label="검색">
+        <img src="image/search.svg" alt="검색">
+      </button>
+    </div>
+    <nav class="scroll-menu">
+      <button class="menu-btn" aria-label="메뉴">
+        <span></span><span></span><span></span>
+      </button>
+      <ul>
+        <li class="active">MISSHA</li>
+        <li>베스트&신상품</li>
+        <li>스킨케어</li>
+        <li>헤어&바디</li>
+        <li>이벤트</li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- SIDE MENU -->
+  <div class="side-menu-overlay" id="sideMenuOverlay"></div>
+  <div class="side-menu" id="sideMenu">
+    <div class="side-menu-header">
+      <span class="side-menu-logo">MISSHA</span>
+      <button class="side-menu-close" id="sideMenuClose" aria-label="닫기">×</button>
+    </div>
+    <div class="side-menu-lang">
+      <button class="lang-btn active">KR</button>
+      <button class="lang-btn">EN</button>
+    </div>
+    <nav class="side-menu-nav">
+      <ul>
+        <li>MISSHA</li>
+        <li>베스트&신상품 <span class="arrow">▼</span></li>
+        <li>스킨케어 <span class="arrow">▼</span></li>
+        <li>메이크업 <span class="arrow">▼</span></li>
+        <li>헤어&바디 <span class="arrow">▼</span></li>
+        <li>#MISSHA</li>
+        <li>이벤트 <span class="arrow">▼</span></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- MAIN SLIDE -->
+  <section class="main-slide">
+    <div class="slides">
+      <a href="sub.html">
+        <div class="slide active" style="background-image:url('image/slide-1.png')">
+          <div class="slide-inner-text">
+            <div class="slide-title">팥티놀 모공 데드 필 드롭 25</div>
+            <div class="slide-desc">피지악귀 물리치는 1분 데드필 작두세럼</div>
+          </div>
+        </div>
+      </a>
+      <div class="slide" style="background-image:url('image/slide-2.png')">
+        <div class="slide-inner-text">
+          <div class="slide-title title2">미샤 M퍼펙트커버 세럼 비비크림</div>
+          <div class="slide-desc desc2">스킨케어 & 메이크업이 한 번에 가능한 비비크림</div>
+        </div>
+      </div>
+      <div class="slide" style="background-image:url('image/slide-3.png')">
+        <div class="slide-inner-text">
+          <div class="slide-title">M 비비 부머</div>
+          <div class="slide-desc">진주빛 화사함을 더해주는 비비 프라이머</div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-progress-bar-wrap">
+        <div class="slide-progress-bar">
+            <div class="slide-progress-active"></div>
+        </div>
+    </div>
+  </section>
+
+  <!-- ICON MENU -->
+  <section class="icon-menu">
+    <div class="icon-wrap">
+      <div class="icon-bubble active">
+        <span class="icon-bg">
+          <img class="icon-back" src="image/all.svg" alt="icon-back-all">
+        </span>
+        <span class="icon-label-main">ALL</span>
+      </div>
+      <div class="icon-bubble">
+        <span class="icon-bg">
+          <img class="icon-back" src="image/newicon.svg" alt="icon-back-new">
+        </span>
+        <span class="icon-label-main">NEW</span>
+      </div>
+      <div class="icon-bubble">
+        <span class="icon-bg">
+          <img class="icon-back" src="image/icon-back1.png" alt="icon-back-skin">
+        </span>
+        <span class="icon-label-main">SKIN</span>
+      </div>
+      <div class="icon-bubble">
+        <span class="icon-bg">
+          <img class="icon-back" src="image/icon-back2.png" alt="icon-back-makeup">
+        </span>
+        <span class="icon-label-main">MAKEUP</span>
+      </div>
+      <div class="icon-bubble">
+        <span class="icon-bg">
+          <img class="icon-back" src="image/icon-back3.png" alt="icon-back-body">
+        </span>
+        <span class="icon-label-main">BODY</span>
+      </div>
+    </div>
+
+  <!-- NEW SECTION -->
+  <section class="session new">
+    <div class="session-title-bar">
+      <div class="session-title">
+        <img src="image/new.svg" alt="NEW">
+        <span>NEW</span>
+      </div>
+      <button class="view-all-btn">전체보기 &gt;</button>
+    </div>
+    <div class="session-items new-items">
+      <div class="new-item-group">
+        <img src="image/new1.png" alt="M퍼펙트커버비비크림익스">
+        <div class="item-title">M퍼펙트커버비비크림익스</div>
+        <div class="item-desc">모공, 잡티, 붉은기 매끈 커버 빨간 비비<br>8,200원</div>
+      </div>
+      <div class="new-item-group">
+        <img src="image/new2.png" alt="M퍼펙트커버 세럼 비비크림">
+        <div class="item-title">M퍼펙트커버 세럼 비비크림</div>
+        <div class="item-desc">스킨케어 &amp; 메이크업이 한번에 가능한<br>하이브리드 비비<br>10,000원</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEST SECTION -->
+  <section class="session best">
+    <div class="session-title-bar">
+      <div class="session-title best-title">
+        <img src="image/best.svg" alt="BEST">
+        <span>BEST</span>
+      </div>
+      <button class="view-all-btn best-view-btn">전체보기 &gt;</button>
+    </div>
+    <div class="best-slider-wrap">
+      <div class="best-slider">
+        <div class="best-card">
+          <div class="best-img-tag">
+            <a href="sub.html">
+              <img src="image/best1.png" alt="레드빈 데드필">
+              <span class="best-tag">SKIN CARE</span>
+            </a>
+          </div>
+        </div>
+        <div class="best-card">
+          <div class="best-img-tag">
+            <img src="image/best2.png" alt="비비 크림">
+            <span class="best-tag">BODY&HAIR</span>
+          </div>
+        </div>
+        <div class="best-card">
+          <div class="best-img-tag">
+            <img src="image/missha-3.jpg" alt="클린 토너">
+            <span class="best-tag">SKIN CARE</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS & EVENT SECTION -->
+  <section class="session news">
+    <div class="session-title-bar">
+      <div class="session-title">
+        <img src="image/news.svg" alt="NEWS">
+        <span>NEWS & EVENT</span>
+      </div>
+      <button class="view-all-btn">전체보기 &gt;</button>
+    </div>
+    <div class="news-slider">
+      <div class="news-card">
+        <img src="image/news2.jpg" alt="NEWS1">
+        <div class="news-caption">
+          <div class="news-title">불고데 마스카라 스킨케어링 쿠션 EVENT</div>
+          <div class="news-desc">여름 메이크업 미샤로 정착<br><span class="news-hash">#불고데마스카라 #스킨케어링쿠션</span></div>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="image/news1.jpg" alt="NEWS2">
+        <div class="news-caption">
+          <div class="news-title blue">수분왕찐보습 EVENT</div>
+          <div class="news-desc">미샤 수분왕 찐보습 CHECK LIST!<br><span class="news-hash">수분케어에 누구보다 진심이라면! 셀프 수분점검하자</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- #MISSHA SECTION -->
+  <section class="session missha">
+    <div class="session-title-bar">
+      <div class="session-title">
+        <img src="image/missha.svg" alt="#MISSHA">
+        <span>#MISSHA</span>
+      </div>
+      <button class="view-all-btn">전체보기 &gt;</button>
+    </div>
+    <div class="missha-grid">
+      <div class="missha-item">
+        <img src="image/missha-1.jpg" alt="#리얼비타씨 #비타씨플러스">
+        <div class="missha-tags tags1">
+          <span>#리얼비타씨</span> <span>#비타씨플러스</span>
+        </div>
+      </div>
+      <div class="missha-item">
+        <img src="image/missha-2.jpg" alt="#더퍼스트에센스 #타임레볼루션">
+        <div class="missha-tags tags2">
+          <span>#더퍼스트에센스</span> <span>#타임레볼루션</span>
+        </div>
+      </div>
+      <div class="missha-item wide">
+        <img src="image/missha-3.jpg" alt="#수퍼아쿠아 #울트라히알론">
+        <div class="missha-tags tags3">
+          <span>#수퍼아쿠아</span> <span>#울트라히알론</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <nav class="footer-nav">
+      <a href="#partner">PARTNER ZONE</a>
+      <a href="#terms">이용약관</a>
+      <a href="#privacy">개인정보처리방침</a>
+    </nav>
+
+    <div class="family-site-wrapper">
+      <select class="family-site-select" id="familySite">
+        <option value="">Family Site</option>
+        <option value="nunc">nunc</option>
+        <option value="apieu">A'pieu</option>
+        <option value="ablecnc">ABLE C&C</option>
+      </select>
+    </div>
+
+    <div class="company-info">
+      <div class="company-name">(주)에이블씨앤씨</div>
+      <div>서울특별시 중구 남대문로 78, 7층(남창1가, 타임워크광동빌딩)</div>
+      <div>E-Mail | <a href="mailto:cs@ableshop.net">cs@ableshop.net</a></div>
+    </div>
+
+    <div class="copyright">
+      COPYRIGHT © ABLEC&C. ALL RIGHT RESERVED.
+    </div>
+
+    <div class="social-links">
+      <a href="https://youtube.com" target="_blank" aria-label="YouTube">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+        </svg>
+      </a>
+      <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+        </svg>
+      </a>
+      <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+        </svg>
+      </a>
+    </div>
+    </footer>
+
+  <!-- 하단 네비게이션 -->
+  <nav class="bottom-nav">
+    <a href="#"><img src="image/home.svg" alt="Home"><span>홈</span></a>
+    <a href="#"><img src="image/menu.svg" alt="Menu"><span>메뉴</span></a>
+    <a href="mypage.html"><img src="image/mypage.svg" alt="MyPage"><span>마이페이지</span></a>
+    <a href="#"><img src="image/bag.svg" alt="Bag"><span>장바구니</span></a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
